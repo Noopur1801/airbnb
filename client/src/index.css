@@ -1,0 +1,14 @@
+body { font-family: system-ui, sans-serif; margin: 0; background: #0f172a; color: #e2e8f0; }
+.container { max-width: 1200px; margin: 0 auto; padding: 1.5rem; }
+.card { background: #1e293b; padding: 1rem; border-radius: 8px; display: flex; flex-direction: column; gap: 0.6rem; }
+.lobby-grid, .bottom-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem; margin-top: 1rem; }
+.board-grid { display: grid; grid-template-columns: repeat(5, minmax(180px, 1fr)); gap: 0.75rem; margin: 1rem 0; overflow-x: auto; }
+.day-col { background: #1e293b; padding: 0.75rem; border-radius: 8px; min-height: 220px; }
+.item-card { background: #334155; padding: 0.6rem; border-radius: 6px; margin-bottom: 0.5rem; }
+.item-actions, .row, .war-header, .top-bar { display: flex; gap: 0.5rem; align-items: center; justify-content: space-between; }
+.banner { background: #7f1d1d; color: #fecaca; padding: 0.6rem 0.9rem; border-radius: 6px; }
+.ai-box { background: #0f172a; padding: 0.6rem; border-radius: 6px; }
+.error { color: #fca5a5; margin: 0; }
+input, select, button { padding: 0.5rem 0.65rem; border-radius: 6px; border: 1px solid #475569; background: #0f172a; color: #f8fafc; }
+button { cursor: pointer; background: #2563eb; border-color: #2563eb; }
+button:disabled { opacity: 0.45; cursor: not-allowed; }
